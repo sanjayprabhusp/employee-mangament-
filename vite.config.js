@@ -10,7 +10,6 @@ export default defineConfig({
         target: 'https://company-shaping-explode.ngrok-free.dev',
         changeOrigin: true,
         secure: true,
-        rewrite: (path) => path.replace(/^\/api/, ''),
       },
     },
   },
